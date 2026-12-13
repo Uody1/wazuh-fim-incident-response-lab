@@ -1,0 +1,7 @@
+<!--
+  Added inside the <syscheck> section of the Wazuh agent's ossec.conf on Windows-Lab.
+  realtime="yes" reports changes as they happen instead of on the scheduled scan.
+  Existing Windows file and registry monitoring entries were left in place.
+  Back up ossec.conf before editing, restart the agent, and confirm a test alert afterwards.
+-->
+<directories realtime="yes">C:\WazuhLab\Monitored</directories>
